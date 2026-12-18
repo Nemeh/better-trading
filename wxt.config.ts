@@ -42,9 +42,12 @@ export default {
             },
         ],
         icons: { 128: 'assets/images/logo.png' },
-        browser_specific_settings: {
+                browser_specific_settings: {
             gecko: {
-                id: process.env.FIREFOX_EXTENSION_ID || 'better-trading@example.com',
+                id: process.env.FIREFOX_EXTENSION_ID || 'better-trading-custom@nemeh.local',
+                data_collection_permissions: {
+                    required: ['none'],
+                },
             },
         },
     },
